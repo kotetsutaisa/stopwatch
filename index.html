@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StopWatch</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main class="main">
+    <div class="main-container">
+        <div class="content-area">
+          <div id="display" class="display">
+            <span id="hh" class="hh-tx">00</span>:<span id="mm" class="mm-tx">00</span>:<span id="ss" class="ss-tx">00</span>.<span id="cs" class="cs-tx">00</span>
+          </div>
+          <div class="label hh">時間</div>
+          <div class="label mm">分</div>
+          <div class="label ss">秒</div>
+        </div>
+    </div>
+    <div class="btn-area">
+      <button type="button" id="start" class="btn">
+        <img src="images/Play.svg" alt="タイマーボタン">
+      </button>
+      <button type="button" id="stop" class="btn disabled" disabled>
+        <img src="images/Pause.svg" alt="タイマーボタン">
+      </button>
+      <button type="button" id="reset" class="btn">
+        <img src="images/ArrowUUpLeft.svg" alt="リセットボタン">
+      </button>
+    </div>
+  </main>
+</body>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="./main.js"></script>
+</html>
